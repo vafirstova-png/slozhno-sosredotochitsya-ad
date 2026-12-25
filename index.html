@@ -1,40 +1,193 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
+<head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+
     <script src="./scripts/script.js"></script>
-  </head>
-  <body class="page">
+</head>
+<body class="page">
     <header class="header decorated-zone">
-      <nav class="header__theme-menu">
-        <ul class="header__theme-menu-list">
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_light"
-            >
-              День
-            </button>
-          </li>
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-              disabled
-            >
-              Авто
-            </button>
-          </li>
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_dark"
-            >
-              Неон
-            </button>
-          </li>
-        </ul>
-      </nav>
+        <p class="header__rec" aria-hidden="true">REC</p>
+
+        <nav class="header__theme-menu">
+            <ul class="header__theme-menu-list">
+                <li class="header__theme-menu-item">
+                    <button class="header__theme-menu-button header__theme-menu-button_type_light">
+                        День
+                    </button>
+                </li>
+                <li class="header__theme-menu-item">
+                    <button class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto" disabled>
+                        Авто
+                    </button>
+                </li>
+                <li class="header__theme-menu-item">
+                    <button class="header__theme-menu-button header__theme-menu-button_type_dark">
+                        Неон
+                    </button>
+                </li>
+            </ul>
+        </nav>
+
+        <h1 class="header__title">no focus</h1>
+        <p class="title-decor header__subtitle">
+            Что делать, когда не можешь делать ничего<br />
+            Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+        </p>
     </header>
-  </body>
+
+    <main class="main">
+        <section class="section">
+            <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+            <div class="section__content">
+                <article class="card">
+                    <h3 class="title-decor card__title">Многозадачность</h3>
+                    <p class="card__text">
+                        Особенно сложно сосредоточиться, когда задач много и все они — важные.
+                        Где же легендарная многозадачность, когда она так нужна вам (и всем нанимающим
+                        менеджерам этого мира)? А дело в том, что её просто не существует. Исследователи
+                        выяснили, что мозгу тяжело концентрироваться даже на двух делах одновременно.
+                        А когда в поле внимания попадает несколько важных задач, организм паникует
+                        и выделяет кортизол и адреналин — «гормоны стресса». Из-за этого мы работаем
+                        невнимательно: ошибаемся и быстро устаём.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3 class="title-decor card__title">Дофамин</h3>
+                    <p class="card__text">
+                        С гормонами стресса всё понятно, но дальше — ещё интереснее. В нашей
+                        невозможности сосредоточиться замешана и дофаминовая система вознаграждения
+                        мозга. Причём тут он? Мы часто отвлекаемся от важной задачи на что-то более
+                        «приятное» для мозга — с виду из-за удовольствия, но в итоге в нём нуждаемся.
+                        Получается замкнутый круг: чем больше отвлекаешься, тем больше удовольствия
+                        получаешь.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section_type_columns">
+            <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+            <div class="section__content">
+                <article class="card">
+                    <h3 class="title-decor card__title">Многозадачность</h3>
+                    <p class="card__text">
+                        Как концентрация может снижаться из-за... концентрация? Логично, что стрессовая
+                        ситуация (и резко меняющийся мир в целом) заставляет нас постоянно
+                        «сканировать» окружающую среду на предмет опасности. Но вместо реальной
+                        опасности, мы часто боимся совершенно иррациональных вещей, например — не
+                        успеть сделать всё вовремя, или не сделать всё сразу.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3 class="title-decor card__title">Еда</h3>
+                    <p class="card__text">
+                        «Быстрые углеводы — сахар, белый хлеб, сладости — превращаются в глюкозу,
+                        которая быстро поступает в кровь и помогает нам почувствовать себя бодрее
+                        и энергичнее. Но уже через полчаса уровень глюкозы резко падает, и мы
+                        чувствуем усталость и апатию. А в результате мозг, который так нуждался
+                        в глюкозе, оказывается без топлива». Такие продукты дают нам прилив сил
+                        только на короткое время, а потом мы чувствуем ещё большую усталость
+                        и неспособность сосредоточиться.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3 class="title-decor card__title">Гаджеты</h3>
+                    <p class="card__text">
+                        Да, да, это та самая ситуация, когда на экране ноутбука — двадцать вкладок,
+                        а на телефоне — ещё столько же, и в кармане — ещё один. Мы уже сами
+                        не понимаем, как оказались в таком состоянии. Как ни странно, постоянное
+                        «подглядывание» в телефон не помогает нам сосредоточиться. Наоборот, чем
+                        чаще мы проверяем уведомления, тем больше времени уходит на то, чтобы
+                        вернуться к работе.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section__title">
+                Как концентрироваться лучше, чем сейчас (то есть дольше трёх секунд)
+            </h2>
+            <div class="section__content">
+                <article class="card">
+                    <h3 class="title-decor card__title_regular">Представьте себя и обои</h3>
+                    <p class="card__text">
+                        Мы писали в рубрике, что дело в «лёгкой медитации», которая может
+                        стать ключом к решению проблем с концентрацией. А что если вместо сложных
+                        задач нам показывают... сами задачи? В такие моменты можно закрыть глаза
+                        и представить, что вы смотрите на обои. Представьте, что ваши глаза
+                        отдыхают, и вы не пытаетесь ничего сделать. Мозг перестаёт искать
+                        «спасение» в телефоне и возвращается к работе.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3 class="title-decor card__title_regular">Включите музыку</h3>
+                    <p class="card__text">
+                        Но не любую, и не любимую. Любимая может быть связана с сильными
+                        положительными эмоциями, которые тоже очень сильно отвлекают. Подойдёт
+                        тихая, спокойная, умеренно-ритмичная. Можно использовать «белый шум»
+                        или инструментальную музыку без слов.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3 class="title-decor card__title_regular">Прогуляйтесь</h3>
+                    <p class="card__text">
+                        Или даже пробегитесь. Лучше найти парк или лес: один эксперимент показал,
+                        что созерцание природы повышает концентрацию, в то время как после просмотра
+                        видео с городом она падает. Можно совместить приятное с полезным —
+                        прогулки по лесу или бег — так в мозг поступает больше кислорода и он
+                        лучше работает. Но есть и другой способ: если вы не любите прогулки,
+                        можно просто выйти из дома, например, пройтись до магазина. Главное —
+                        сменить обстановку.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3 class="title-decor card__title_regular">Крепкий кофе</h3>
+                    <p class="card__text">
+                        Мы — не латте-сомелье, но это правда важно. Выбирайте продукты, которые
+                        препятствуют резким скачкам сахара в крови. Например, с высоким содержанием
+                        клетчатки: овощи, бобовые, хлеб из цельной муки, орехи, ягоды (все они —
+                        источники клетчатки и магния).
+                    </p>
+                </article>
+                <article class="card">
+                    <h3 class="title-decor card__title_regular">Читайте</h3>
+                    <p class="card__text">
+                        Настоящие бумажные книги. Это правда помогает с концентрацией: чтобы
+                        прочитать пост в соцсети, достаточно нескольких минут или даже секунд.
+                        А вот процесс чтения бумажной книги — длительный, требует усидчивости
+                        и тренирует навык удержания внимания.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <img class="gallery__image" src="./images/landscape.png" alt="Пейзаж на закате" loading="lazy" />
+            <img class="gallery__image" src="./images/ice-cream.png" alt="Мороженое с котиком" loading="lazy" />
+            <img class="gallery__image" src="./images/cassette.png" alt="Кассета" loading="lazy" />
+            <img class="gallery__image" src="./images/books.png" alt="Стопка книг" loading="lazy" />
+            <img class="gallery__image" src="./images/street.png" alt="Улица" loading="lazy" />
+        </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+        <h2 class="footer__title">focus</h2>
+    </footer>
+</body>
 </html>
