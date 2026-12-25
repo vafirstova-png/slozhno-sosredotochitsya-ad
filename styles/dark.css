@@ -6,7 +6,7 @@
 
 :root.theme-dark {
     --bg-color: #000028;
-    --bg-image: url('../images/dark.png');
+    --bg-image: url('../images/cover-image-dark.png');
     --text-color: #f1b2ce;
     --accent-color: #ff0070;
     --title-color: #db00ff;
