@@ -113,7 +113,7 @@
     line-height: 0.825;
     color: var(--title-color);
     text-shadow: 4px 4px 0 var(--title-shadow-color);
-    margin-left: -20px;
+    margin-left: 0px;
 }
 
 
